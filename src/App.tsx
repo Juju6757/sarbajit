@@ -211,7 +211,7 @@ const data = {
       location: "Rayagada, Odisha, India",
       degree: "Matriculation (10th) – CHSE Board",
       dates: "2022",
-      details: "Score: 83.33%"
+      details: "Score: 83.67%"
     }
   ] as EducationItem[],
   certifications: [
